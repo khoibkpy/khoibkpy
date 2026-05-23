@@ -1,4 +1,6 @@
-## Hi there 👋
+# Hi there 👋
+
+I'm a final-year Computer Science Honors student at Ho Chi Minh City University of Technology (HCMUT), specializing in Applied Artificial Intelligence and Game Development.
 
 <!--
 **khoibkpy/khoibkpy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
